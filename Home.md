@@ -1,9 +1,14 @@
 RSP Lab is a framework for RDF Stream Processing Engine benchmarking. It integrate several RSP Benchmarks and allows to design experiment involving their benchmarks' dataset, streams and queries.
 
 It includes:
-* Two RSP Engines baselines, i.e. C-SPARQL engine and CQELS. and the RSP Services
 * [TripleWave](https://github.com/streamreasoning/triplewave) as a configurable RDF Stream Publishing engine
+* Two RSP Engines baselines, i.e. C-SPARQL engine and CQELS. and the RSP Services
 * [RSPLib](https://github.com/riccardotommasini/rsplib) a python library for design and running experiment programmatically
+
+It consists of three logic tiers:
+* Streamer, i.e. which is responsible to stream out the RDF data
+* Consumer, i.e. an RSP engine that can generically consume the RDF Stream
+* Collector, i.e. a sink that collects performance measures and query results for the analysis.
 
 RSPLab relies on the following technologies:
 * Docker

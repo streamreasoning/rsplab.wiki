@@ -1,6 +1,4 @@
-RSP Lab is a framework that for RDF Stream Processing Engine benchmarking.
-It integrate serval RSP Benchmarks and allows to design experiment involving their
-dataset, streams and queries.
+RSP Lab is a framework for RDF Stream Processing Engine benchmarking. It integrate several RSP Benchmarks and allows to design experiment involving their benchmarks' dataset, streams and queries.
 
 It includes:
 * Two RSP Engines baselines, i.e. C-SPARQL engine and CQELS. and the RSP Services

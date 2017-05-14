@@ -10,14 +10,6 @@ It consists of three logic tiers:
 * Consumer, i.e. an RSP engine that can generically consume the RDF Stream
 * Collector, i.e. a sink that collects performance measures and query results for the analysis.
 
-RSPLab relies on the following technologies:
-* Docker
-* Compose
-* Node-JS
-* Java 
-* Python 3+
-* iPython Notebook
-
 # Road Map
 ## Benchmark Integration
  - [CityBench](https://github.com/CityBench/Benchmark/branches) 
@@ -39,4 +31,24 @@ RSPLab relies on the following technologies:
 - [YABench](https://github.com/YABench/yabench) 
    - [] Streams 
    - [] Datasets 
-   - [] Queries 
+   - [] Queries
+
+## Empirical Studies
+- [x] CityBench Eperiments
+- [x] LSBench Experiments
+
+## [RSPLib](https://github.com/streamreasoning/rsplib) [![DOI](https://zenodo.org/badge/84084401.svg)](https://zenodo.org/badge/latestdoi/84084401)
+
+- [x] RSP Engine Wrapper
+- [x] TripleWave Wrapper
+- RSP Sinks
+   - [X] Filesystem (Azure, S3)
+   - [] Zenodo
+   - SPARQL Endpoint
+## RSP-QL Syntax
+   - [] Parser
+   - C-SPARQL Translator
+   - CQELS Translator
+## Workflow Manager
+   - EARL Adoption
+   - Workflow Design

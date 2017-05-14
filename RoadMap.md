@@ -8,19 +8,19 @@
    - [X] Datasets 
    - [X] Queries 
 - [SRBench](https://github.com/jpcik/srbench) 
-   - [X] Streams 
-   - [X] Datasets 
-   - [X] Queries 
+   - [ ] Streams 
+   - [ ] Datasets 
+   - [ ] Queries 
 - [CSRBench](https://github.com/dellaglio/csrbench-oracle) 
    - ~~Streams~~
    - ~~Datasets~~ 
-   - [] Queries
-   - [] Oracle
+   - [ ] Queries
+   - [ ] Oracle
 - [YABench](https://github.com/YABench/yabench) 
-   - [] Streams 
-   - [] Datasets 
-   - [] Queries
-   - [] Oracle
+   - [ ] Streams 
+   - [ ] Datasets 
+   - [ ] Queries
+   - [ ] Oracle
 
 # Empirical Studies
 - [x] CityBench Eperiments

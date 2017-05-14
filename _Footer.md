@@ -1,0 +1,1 @@
+RSPLib is maintained in a separate repository https://github.com/streamreasoning/rsplib

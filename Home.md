@@ -1,3 +1,5 @@
+![](https://github.com/streamreasoning/rsplab/raw/gh-pages/logo.png)
+
 RSP Lab is a framework for RDF Stream Processing Engine benchmarking. It integrate several RSP Benchmarks and allows to design experiment involving their benchmarks' dataset, streams and queries.
 
 It includes:

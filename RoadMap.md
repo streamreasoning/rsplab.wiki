@@ -34,8 +34,8 @@
    - SPARQL Endpoint
 # RSP-QL Syntax
    - [] Parser
-   - C-SPARQL Translator
-   - CQELS Translator
+   - [] C-SPARQL Translator
+   - [] CQELS Translator
 # Workflow Manager
-   - EARL Adoption
-   - Workflow Design
+   - [] EARL Adoption
+   - [] Workflow Design

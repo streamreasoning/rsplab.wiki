@@ -32,12 +32,12 @@
 - [x] TripleWave Wrapper
 - RSP Sinks
    - [X] Filesystem (Azure, S3)
-   - [] Zenodo
+   - [ ] Zenodo
    - SPARQL Endpoint
 # RSP-QL Syntax
-   - [] Parser
-   - [] C-SPARQL Translator
-   - [] CQELS Translator
+   - [ ] Parser
+   - [ ] C-SPARQL Translator
+   - [ ] CQELS Translator
 # Workflow Manager
-   - [] EARL Adoption
-   - [] Workflow Design
+   - [ ] EARL Adoption
+   - [ ] Workflow Design

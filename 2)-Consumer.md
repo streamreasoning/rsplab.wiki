@@ -6,9 +6,8 @@
 ## CQELS
 * [DockerHub](https://hub.docker.com/r/streamreasoning/cqels/)
 * [GitHub](https://github.com/adejonghe/rspservice/tree/rsplab)
-## RSP Services
 
-# RSP API 
+# RSP Services
 
 http://docs.rsp.apiary.io/
 

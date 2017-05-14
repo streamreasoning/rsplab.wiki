@@ -11,14 +11,16 @@
    - [X] Streams 
    - [X] Datasets 
    - [X] Queries 
-- [CSRBench](link repo) 
+- [CSRBench](https://github.com/dellaglio/csrbench-oracle) 
    - ~~Streams~~
    - ~~Datasets~~ 
-   - [] Queries 
+   - [] Queries
+   - [] Oracle
 - [YABench](https://github.com/YABench/yabench) 
    - [] Streams 
    - [] Datasets 
    - [] Queries
+   - [] Oracle
 
 # Empirical Studies
 - [x] CityBench Eperiments

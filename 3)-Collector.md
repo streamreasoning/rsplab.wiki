@@ -5,13 +5,6 @@ Actually runs on the machine we want to monitor, sending the results to the infl
 
 ## InfluxDB
   * [Docker](https://hub.docker.com/_/influxdb/)
- 
-## Grafana
-  * [Docker](https://hub.docker.com/r/grafana/grafana/)
-
-## iPython Notebook
-  * [RSPLib](https://github.com/riccardotommasini/rsplib)
-  * [Docker](https://hub.docker.com/r/streamreasoning/rsplab-notebook/)
 
 ## RSPSinks
   * [Docker]()

@@ -17,3 +17,26 @@ RSPLab relies on the following technologies:
 * Java 
 * Python 3+
 * iPython Notebook
+
+# Road Map
+## Benchmark Integration
+ - [CityBench](https://github.com/CityBench/Benchmark/branches) 
+   - [X] Streams 
+   - [X] Datasets 
+   - [X] Queries 
+- [LSBench](https://code.google.com/archive/p/lsbench/wikis) 
+   - [X] Streams 
+   - [X] Datasets 
+   - [X] Queries 
+- [SRBench](https://github.com/jpcik/srbench) 
+   - [X] Streams 
+   - [X] Datasets 
+   - [X] Queries 
+- [CSRBench](link repo) 
+   - ~~Streams~~
+   - ~~Datasets~~ 
+   - [] Queries 
+- [YABench](https://github.com/YABench/yabench) 
+   - [] Streams 
+   - [] Datasets 
+   - [] Queries 

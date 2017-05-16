@@ -13,7 +13,7 @@ The current implementation consists of two subtiers, the data tier and triplewav
 We suggest deploying Postgress and Sesame together into a single VM.
 This is possible running:
 
-`docker-compose -f data/docker-compose.yml up -d` 
+`docker-compose  up -d` 
 
 from the folder /rsplab/streamer/citybench/data
 

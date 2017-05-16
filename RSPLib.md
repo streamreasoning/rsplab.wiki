@@ -4,15 +4,15 @@
 pip install rsplib
 
 ## Build
-
-## Submodules
+git clone https://github.com/streamreasoning/rsplib.git
+cd rsplib && python install.py
 
 ## Packages
- * (Experiments)
+ * [Experiments]()
     - Design
     - Execution
     - Report
- * Processing
+ * [Processing]()
    - TripleWave
    - RSP Engine
    - RSP Sinks

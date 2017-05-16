@@ -9,5 +9,9 @@
 * [GitHub](https://github.com/adejonghe/rspservice/tree/rsplab)
 
 ## How To Extend Consumer
-
-## [RSP Services Documentation](https://github.com/streamreasoning/rsplab/wiki/RSP-Services)
+* Using Java:
+    - Marco Balduini's Implementation [link]()
+    - Alexander De Jonghe's Implementation [link]() **Used**
+* Implementing your own client:
+    - Apiary [Documentation](http://docs.rsp.apiary.io/)
+    - RSP Lab [Documentation](https://github.com/streamreasoning/rsplab/wiki/RSP-Services)

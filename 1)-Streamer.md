@@ -1,5 +1,3 @@
-# Register Mode
-
 # [Citybench](https://github.com/streamreasoning/rsplab/tree/master/streamer/citybench)
 Benchmark's data are stored in a relational database, 
 annotated in RDF using R2RML mappings.
@@ -51,8 +49,6 @@ To deploy and undeploy CityBench Stream we provide two bash scripts:
 - delete all the stopped containers
 - delete all the non-base images
 
-
-
 # LSBench
 
 * Generator
@@ -62,3 +58,5 @@ To deploy and undeploy CityBench Stream we provide two bash scripts:
    * Start
 
 # Register Mode
+
+# How to extend Streamer

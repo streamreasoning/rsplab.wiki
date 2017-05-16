@@ -1,22 +1,19 @@
-
-# Install
+# What is RSP Lib
+## Install
 
 pip install rsplib
 
-# Build
+## Build
 
-# Submodules
+## Submodules
 
-# Packages
- 
-## Experiments
-### Design
-### Execution
-### Report
-## Processing
-### RSP Engine
-### TripleWave
-   
-## Docker 
-
+## Packages
+ * (Experiments)
+    - Design
+    - Execution
+    - Report
+ * Processing
+   - TripleWave
+   - RSP Engine
+   - RSP Sinks
 

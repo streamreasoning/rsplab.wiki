@@ -41,9 +41,9 @@ To deploy and undeploy CityBench Stream we provide two bash scripts:
    - stream name that identifies the stream;
 - builds a docker image per stream starting to the base one on DockerHub;
 - runs such images in delayed mode, i.e. the need a REST GET call to their /start endpoint to run;
-- [Optional] run an instance of cAdvisor to monitor the streams;
-- [Optional] creates dashboards remotely on Grafana for each stream.
 - [Optional] -q /path/to/list/of/stream/names can be used to deploy several streams at once
+- [] TODO: making optional the run an instance of  to monitor the streams; (now default)
+- [] TODO: making optional the creation of creates dashboards remotely on Grafana for each stream. (now default)
 ```stop.sh`
 - stops all the running containers
 - delete all the stopped containers

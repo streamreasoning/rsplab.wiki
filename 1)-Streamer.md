@@ -43,8 +43,8 @@ To deploy and undeploy CityBench Stream we provide two bash scripts:
 - runs such images in delayed mode, i.e. the need a REST GET call to their /start endpoint to run;
 - [Optional] run an instance of cAdvisor to monitor the streams;
 - [Optional] creates dashboards remotely on Grafana for each stream.
-
-`stop.sh`
+- [Optional] -q /path/to/list/of/stream/names can be used to deploy several streams at once
+```stop.sh`
 - stops all the running containers
 - delete all the stopped containers
 - delete all the non-base images

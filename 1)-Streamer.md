@@ -34,7 +34,7 @@ This image is available also on DockeHub as [streamreasoning/triplewave:rsplab](
 
 To deploy and undeploy CityBench Stream we provide two bash scripts:
 `start.sh`
-- checks if a new version of TripleWave docker image is available;
+-  checks if a new version of TripleWave docker image is available;
 -  generates configuration properties for the chosen streams to use in TripleWave;
    Available custom fields are:
    - run.uuid that identifies the current stream run, and
@@ -48,6 +48,8 @@ To deploy and undeploy CityBench Stream we provide two bash scripts:
 - stops all the running containers
 - delete all the stopped containers
 - delete all the non-base images
+
+## AAA Change base_url to the one of your sesame endpoint in [streamer/citybench/scripts/build](https://github.com/streamreasoning/rsplab/blob/master/streamer/citybench/scripts/build)
 
 # LSBench
 

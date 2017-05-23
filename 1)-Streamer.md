@@ -16,7 +16,7 @@ This is possible running:
 
 `docker-compose  up -d` 
 
-from the folder /rsplab/streamer/citybench/sesame
+from the folder /rsplab/streamer/citybench/data
 
 running `make datatier` 
 

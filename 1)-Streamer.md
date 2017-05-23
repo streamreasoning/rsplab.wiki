@@ -10,6 +10,7 @@ The current implementation consists of two subtiers, the data tier and triplewav
 * Sesame 2.7 and Ontop [Installation Guide](https://github.com/ontop/ontop/wiki/Sesame-SPARQL-endpoint-installation)
    - [Mappings](https://github.com/streamreasoning/rsplab/tree/master/streamer/citybench/sesame/quest/obda)
 
+### Run
 We suggest deploying Postgress and Sesame together into a single VM.
 This is possible running:
 
@@ -23,6 +24,8 @@ from the main /rsplab/streamer/citybench/
 
 or manually running the docker images. 
 Notably, Sesame **MUST** be linked to postgres.
+
+### Create Sesame Repository
 
 ## TripleWave
 
